@@ -11,10 +11,10 @@ This page displays a signup form.
 * `POST /api/user/new`
 ## `/`
 This page will render the post's that the user follows. This will act as our "home" page when a user has successfuly authenticated. Renders the title, tag's, and intitial part of the post body.  
-    * `GET /api/post` 
+* `GET /api/post` 
 ## `/post/new`
-    This page displays a form where the user can create a new post. 
-    * `POST /api/post`
+This page displays a form where the user can create a new post. 
+* `POST /api/post`
 ## `/post/:id`
 On this page the user will be able to view the post and associated comments / tag's /emomji's. If the logged in userId matches the postOwner id the author will be able to do the following:
 
