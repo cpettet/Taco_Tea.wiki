@@ -18,28 +18,28 @@ This page will render the post's that the user follows. This will act as our "ho
     ## `/post/:id`
 On this page the user will be able to view the post and associated comments / tag's /emomji's. If the logged in userId matches the postOwner id the author will be able to do the following:
 
-    * Delete the story
-        *  `DELETE /api/post/:id`
-    * Delete an associated comment
-        *  `DELETE /api/comment/:id`
-    * Edit the story
-        *  `PATCH /api/post/:id`
-    
-    General users will be able to do the following: 
-    * Create a comment for a story
-        *  `POST /api/comment/new`
-    * Update their own comment
-        *  `PATCH /api/comment/:id/update`
-    * Delete their own comment
-        *  `DELETE /api/comment/:id/`
-    * React with an emoji
-        *  `POST /api/post/:id/emojis`
-    * Delete their own emoji
-        *  `DELETE /api/post/:id/emojis`
-    * React with an emoji on a comment
-        *  `POST /api/comment/:id/emojis`
-    * Delete their own emoji on a comment
-        *  `DELETE /api/coment /:id/emojis`
+* Delete the story
+    *  `DELETE /api/post/:id`
+* Delete an associated comment
+    *  `DELETE /api/comment/:id`
+* Edit the story
+    *  `PATCH /api/post/:id`
+
+General users will be able to do the following: 
+* Create a comment for a story
+    *  `POST /api/comment/new`
+* Update their own comment
+    *  `PATCH /api/comment/:id/update`
+* Delete their own comment
+    *  `DELETE /api/comment/:id/`
+* React with an emoji
+    *  `POST /api/post/:id/emojis`
+* Delete their own emoji
+    *  `DELETE /api/post/:id/emojis`
+* React with an emoji on a comment
+    *  `POST /api/comment/:id/emojis`
+* Delete their own emoji on a comment
+    *  `DELETE /api/coment /:id/emojis`
 
 ## `/user/:id`
 
