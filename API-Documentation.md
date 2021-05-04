@@ -3,10 +3,10 @@
 ### Emoji Routes
 
 * React with an emoji
-    *  `POST /api/post/:id/emojis`
+    *  `POST /api/posts/:id/emojis`
 * Delete their own emoji
-    *  `DELETE /api/post/:id/emojis`
+    *  `DELETE /api/posts/:id/emojis`
 * React with an emoji on a comment
-    *  `POST /api/comment/:id/emojis`
+    *  `POST /api/comments/:id/emojis`
 * Delete their own emoji on a comment
-    *  `DELETE /api/coment /:id/emojis`
+    *  `DELETE /api/coments/:id/emojis`
